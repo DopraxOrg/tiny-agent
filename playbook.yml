@@ -2,4 +2,4 @@
 - hosts: all
   tasks:
     - name: Run Tiny Agent
-      command: python /app/app.py
+      command: python3 /app/app.py
